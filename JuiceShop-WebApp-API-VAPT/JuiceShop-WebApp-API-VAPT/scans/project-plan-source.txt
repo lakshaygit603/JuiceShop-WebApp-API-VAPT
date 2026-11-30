@@ -1,0 +1,307 @@
+Project 2: Advanced Web Application & API Penetration Testing
+Your second cybersecurity portfolio project
+ 4-day project
+
+
+
+
+
+
+
+
+
+medium.com
+
+
+1. What is OWASP Juice Shop?
+OWASP Juice Shop is an intentionally vulnerable web application created for cybersecurity education.
+
+Imagine a real e-commerce website:
+- Users register and log in.
+- Customers search for products.
+- Customers add products to their baskets.
+- Users manage their accounts.
+- The application communicates with backend APIs.
+- The database stores user and product information.
+But Juice Shop deliberately contains security weaknesses.
+
+Our job is to act like an authorized penetration tester hired by a company to evaluate its website.
+
+We will identify vulnerabilities, demonstrate their impact safely, collect evidence, and recommend fixes.
+2. What exactly are we building?
+We are NOT developing a shopping website.
+
+We are building a complete Web Application and API VAPT assessment project using Juice Shop as our target.
+
+The architecture will look like this:
+Kali Linux – Security Testing Machine
+
+Your penetration testing environment
+
+Burp Suite + Nmap + Browser
+
+Intercept, inspect, enumerate and test
+
+OWASP Juice Shop
+
+Intentionally vulnerable target running through Podman
+
+Vulnerability Assessment
+
+Findings, evidence, impact and remediation
+
+Professional VAPT Report + GitHub Portfolio
+
+Final deliverables and demonstration video
+
+
+3. What vulnerabilities will we investigate?
+These are our planned testing areas. We will confirm findings only after testing.
+
+
+
+
+
+
+
+
+
+
+1. SQL Injection (SQLi)
+
+Test whether manipulated input can interfere with database queries.
+High priority
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Cross-Site Scripting (XSS)
+
+Test whether untrusted input can execute JavaScript in a user's browser.
+High priority
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Broken Access Control / IDOR
+
+Test whether one user can access another user's protected information.
+High priority
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. Authentication and Session Security
+
+Investigate login validation, session handling, and token security.
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. API Security Testing
+
+Investigate API endpoints, HTTP methods, authorization and input validation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+6. Security Misconfiguration
+
+Examine response headers, error handling, exposed information and configuration.
+
+
+
+We'll also map findings to OWASP Top 10 and relevant CWE identifiers.
+4. Our actual four-day execution plan
+Day	What we will do	Deliverable
+Day 1	Lab setup, application mapping, technology fingerprinting, API discovery	Reconnaissance report
+Day 2	SQLi, XSS, authentication and access-control testing	Vulnerability evidence
+Day 3	Advanced API testing, authorization, session and business logic testing	API security assessment
+Day 4	Validate findings, CVSS scoring, remediation, final report and GitHub	Complete VAPT portfolio
+
+5. What makes this an advanced project?
+A beginner might simply run a vulnerability scanner and show its results.
+
+We will follow a more professional workflow:
+1. Understand the application and its architecture.
+2. Map endpoints and understand HTTP requests and responses.
+3. Perform manual testing, not just automated scanning.
+4. Validate vulnerabilities with reproducible evidence.
+5. Determine business impact and realistic attack scenarios.
+6. Map vulnerabilities to OWASP and CWE.
+7. Assign CVSS severity with justification.
+8. Recommend specific remediation.
+9. Produce an executive summary and technical report.
+10. Record a demonstration of the assessment.
+Example of a professional finding:
+Field	Example
+Finding	Broken Access Control
+Asset	User account API
+Severity	To be determined
+Evidence	Captured request and response
+Impact	Potential unauthorized access
+Remediation	Server-side authorization checks
+
+This is an example format, not a claim that we have discovered this vulnerability.
+6. What tools will we use?
+
+
+
+
+
+
+
+
+
+
+Burp Suite
+
+Intercept and modify HTTP requests, inspect responses and test APIs.
+
+
+
+
+
+
+
+
+
+
+
+
+Nmap
+
+Authorized service and port discovery.
+
+
+
+
+
+
+
+
+
+
+
+
+OWASP ZAP
+
+Additional web security scanning and validation.
+
+
+
+
+
+
+
+
+
+
+
+
+Postman / curl
+
+API request testing and response analysis.
+
+
+
+
+
+
+
+
+
+
+
+
+Kali Linux + Podman
+
+Testing environment and isolated target deployment.
+
+
+
+7. What will you have when we finish?
+Final portfolio deliverables
+- Complete VAPT project with documented methodology.
+- Reconnaissance and API endpoint inventory.
+- Burp Suite request/response evidence.
+- Validated vulnerability reports.
+- OWASP/CWE mapping and CVSS scoring.
+- Remediation recommendations.
+- GitHub repository with organized evidence.
+- 5–10 minute professional demonstration video.
+
+8. Where are we right now?
+Based on our conversation, we've started:
+- [x] Podman installed.
+- [x] Juice Shop deployment started.
+- [x] Firefox proxy configuration explained.
+- [x] Burp Suite HTTP history workflow explained.
+- [ ] Verify that Burp is actually capturing traffic.
+- [ ] Complete reconnaissance.
+- [ ] Begin vulnerability testing.
+We have not yet confirmed any vulnerabilities in Juice Shop.
+
+One important decision before continuing
+I want to make sure we build the project at the right level.
+How deep do you want this project to go?
+
+Advanced – manual VAPT, APIs, OWASP Top 10, professional reporting.
+
+Industry-level – advanced VAPT plus authentication, business logic, API authorization, deeper testing and professional documentation.
+
+Expert-level – industry-level assessment plus custom Python testing scripts, automation, detailed attack-chain analysis and reproducible validation.
+
+
+Main objective
+
+Build an impressive GitHub and internship portfolio project.
+
+Become highly skilled in real-world web application penetration testing.
+
+Both – strong practical skills and an impressive portfolio
